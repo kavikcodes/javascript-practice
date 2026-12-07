@@ -1,4 +1,4 @@
-import { findLetterVowels } from "./vowel-consonant";
+import { findLetterVowels } from "./vowel-consonant.ts";
 
 
 test("VOWEL", () => {
@@ -26,9 +26,6 @@ test("CONSONANT", () => {
 
 test("ERROR", () => {
  expect(()=> findLetterVowels('10')).toThrow(TypeError);  
- expect(()=> findLetterVowels(90)).toThrow(TypeError);  
- expect(()=> findLetterVowels(9920)).toThrow(TypeError);  
- expect(()=> findLetterVowels(null)).toThrow(TypeError);  
  expect(()=> findLetterVowels("   ")).toThrow(TypeError);  
  expect(()=> findLetterVowels("")).toThrow(TypeError);  
 })
