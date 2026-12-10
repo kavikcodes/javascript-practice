@@ -3,7 +3,7 @@
 export function isFindStudentGrade(grade:number){
  
   if(!Number.isFinite(grade))
-   throw new RangeError("Grade must be infinite");
+   throw new RangeError("Grade must be finite");
   
   if(grade < 0 || grade > 100)
    throw new TypeError("Grade score give 0 to 100")

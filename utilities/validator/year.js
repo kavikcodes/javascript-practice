@@ -5,7 +5,7 @@ export function isYearValidate(year){
  const hasYear = Number(year);   
  
  if(!Number.isFinite(hasYear))
-  throw new RangeError("Year must be infinite");
+  throw new RangeError("Year must be finite");
 
  if(!Number.isInteger(hasYear))
   throw new TypeError("Year must be integer or valid format"); 

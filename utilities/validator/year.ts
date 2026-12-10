@@ -1,16 +1,18 @@
 
 
-export function isYearValidate(year:number):number{
- 
- if(!Number.isFinite(year))
-  throw new RangeError("Year must be infinite");
+export function isYearValidate(year:unknown):number{
 
- if(!/^\d{4}$/.test(String(year)))
+  const hasYear = Number(year);
+ 
+ if(!Number.isFinite(hasYear))
+  throw new RangeError("Year must be finite");
+
+ if(!/^\d{4}$/.test(String(hasYear)))
   throw new TypeError("Year must contain exactly 4 digits"); 
 
-if(year < 1960)
+if(hasYear < 1960)
  throw new TypeError("Year must be start 1960");
 
- return Number(year);
+ return Number(hasYear);
 
 }

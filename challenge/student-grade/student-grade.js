@@ -5,7 +5,7 @@ export function isFindStudentGrade(grade){
   const hasGrade = Number(grade);
   
   if(!Number.isFinite(hasGrade))
-   throw new RangeError("Grade must be infinite");
+   throw new RangeError("Grade must be finite");
   
   if(hasGrade < 0 || hasGrade > 100)
    throw new TypeError("Grade score give 0 to 100")
